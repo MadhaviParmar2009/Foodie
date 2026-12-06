@@ -1,0 +1,191 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Special Offers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8f0;
+    color: #33251f;
+}
+
+header {
+    background: #f47721;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #33251f;
+}
+
+.offers {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.offers h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.offer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.offer-card {
+    background: white;
+    border: 1px solid #f0dfcc;
+    border-radius: 20px;
+    padding: 30px 20px;
+    width: 280px;
+    box-shadow: 0 4px 12px #ddd;
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+}
+
+.offer-card h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.offer-card p {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.offer-card .discount {
+    color: #f47721;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+button {
+    background: #f47721;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 20px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d95e12;
+}
+
+footer {
+    background: #d95e12;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FOODIE</div>
+    <nav>
+        <a href="mm.html">Home</a>
+        <a href="ff.html">Menu</a>
+        <a href="ss.offer.html">Offers</a>
+        <a href="oorder.html">Order</a>
+        <a href="ccontact us.html">Contact Us</a>
+    </nav>
+</header>
+
+<section class="offers">
+    <h1>SPECIAL OFFERS</h1>
+    <p class="subtitle">Save more on your favourite meals!</p>
+
+    <div class="offer-container">
+
+        <div class="offer-card">
+            <h2>FIRST ORDER</h2>
+            <p class="discount">30% OFF</p>
+            <p>Use code: FIRST30</p>
+            <a href="oorder.html"><button>CLAIM OFFER</button></a>
+        </div>
+
+        <div class="offer-card">
+            <h2>WEEKEND DEAL</h2>
+            <p class="discount">Buy 1 Get 1</p>
+            <p>Saturday and Sunday</p>
+            <a href="oorder.html"><button>CLAIM OFFER</button></a>
+        </div>
+
+        <div class="offer-card">
+            <h2>COMBO OFFER</h2>
+            <p class="discount">Save ₹100</p>
+            <p>Food + Drink Combo</p>
+            <a href="oorder.html"><button>CLAIM OFFER</button></a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>FOODIE</h3>
+    <p>Fresh Food, Happy Moments!</p>
+</footer>
+
+</body>
+</html>

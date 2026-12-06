@@ -1,0 +1,212 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Foodie</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8f0;
+    color: #33251f;
+}
+
+header {
+    background: #f47721;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #33251f;
+}
+
+.contact-container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.contact-container h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #725e52;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    border: 1px solid #e8dcd1;
+    border-radius: 10px;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #f47721;
+}
+
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    background: #f47721;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d95e12;
+}
+
+.contact-info {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #eee0d4;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-info h3 {
+    color: #f47721;
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    margin-bottom: 8px;
+    color: #725e52;
+}
+
+footer {
+    background: #d95e12;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .contact-container {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+
+    .contact-info {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FOODIE</div>
+    <nav>
+        <a href="mm.html">Home</a>
+        <a href="ff.html">Menu</a>
+        <a href="ss.offer.html">Offers</a>
+        <a href="oorder.html">Order</a>
+        <a href="ccontact us.html">Contact Us</a>
+    </nav>
+</header>
+
+<main class="contact-container">
+
+    <h2>Drop Us a Message</h2>
+
+    <p class="description">
+        Have a question or something to share?
+        We'd love to hear from you.
+    </p>
+
+    <form >
+
+        <textarea id="message"
+        placeholder="Write your message here..."
+        required></textarea>
+
+        <button type="submit">
+            Send Message.........
+        </button>
+
+    </form>
+
+    <section class="contact-info">
+
+        <div>
+            <h3>Email Us</h3>
+            <p>madhavi.parmar3005@gmail.com</p>
+            <p>ayushi.vasoya@gmail.com</p>
+        </div>
+
+        <div>
+            <h3>Call Us</h3>
+            <p>6355840770</p>
+            <p>9274234470</p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>Thank You!</h3>
+    <p>FOODIE • Fresh Food, Happy Moments</p>
+</footer>
+
+</body>
+</html>

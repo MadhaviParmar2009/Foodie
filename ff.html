@@ -1,0 +1,208 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8f0;
+}
+
+header {
+    background: #f47721;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #33251f;
+}
+
+.menu {
+    padding: 35px 8%;
+    text-align: center;
+}
+
+.menu h1 {
+    color: #33251f;
+    margin-bottom: 12px;
+}
+
+.menu > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 18px;
+    padding: 30px 15px;
+    box-shadow: 0 4px 12px #ddd;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+}
+
+.food-card h2 {
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.food-card p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.food-card h4 {
+    color: #f47721;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #f47721;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d95e12;
+}
+
+footer {
+    background: #d95e12;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FOODIE</div>
+    <nav>
+        <a href="mm.html">Home</a>
+        <a href="ff.html">Menu</a>
+        <a href="ss.offer.html">Offers</a>
+        <a href="oorder.html">Order</a>
+        <a href="ccontact us.html">Contact Us</a>
+    </nav>
+</header>
+
+<section class="menu">
+    <h1>OUR FOOD MENU</h1>
+    <p>Choose your favourite food</p>
+
+    <div class="food-container">
+
+        <div class="food-card">
+            <h2>Pizza</h2>
+            <p>Tomato • Cheese</p>
+            <h4>₹199</h4>
+            <a href="oorder.html"><button>ORDER</button></a>
+        </div>
+
+        <div class="food-card">
+            <h2>Classic Burger</h2>
+            <p>Veg • Cheese • Sauce</p>
+            <h4>₹149</h4>
+            <a href="oorder.html"><button>ORDER</button></a>
+        </div>
+
+        <div class="food-card">
+            <h2>Spring Roll</h2>
+            <p>Crispy • Spicy</p>
+            <h4>₹249</h4>
+            <a href="oorder.html"><button>ORDER</button></a>
+        </div>
+
+        <div class="food-card">
+            <h2>Garlic Bread</h2>
+            <p>Fresh Bread</p>
+            <h4>₹129</h4>
+            <a href="oorder.html"><button>ORDER</button></a>
+        </div>
+
+        <div class="food-card">
+            <h2>Pasta</h2>
+            <p>Creamy • Delicious</p>
+            <h4>₹179</h4>
+            <a href="order.html"><button>ORDER</button></a>
+        </div>
+
+        <div class="food-card">
+            <h2>Sandwich</h2>
+            <p>Fresh • Loaded</p>
+            <h4>₹99</h4>
+            <a href="oorder.html"><button>ORDER</button></a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>FOODIE</h3>
+    <p>Fresh Food, Happy Moments!</p>
+</footer>
+
+</body>
+</html>
